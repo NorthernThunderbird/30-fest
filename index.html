@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gustav & Annabel — 30 ÅRS FEST</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <canvas id="room"></canvas>
+
+  <!-- Annabel GIF – positioneras via JS, mix-blend-mode: screen tar bort svart bg -->
+  <img id="annabel-gif" src="assets/annabel.gif" class="char-img" alt="Annabel" />
+
+  <!-- Gustav GIF – samma trick med screen blend -->
+  <img id="gustav-gif" src="assets/gustav.gif" class="char-img" alt="Gustav" />
+
+  <!-- Speech bubble – positioneras via JS -->
+  <div id="bubble" class="bubble">
+    Snurra hjulet!! 🎡
+    <div class="bubble-tail"></div>
+  </div>
+
+  <!-- Reveal overlay -->
+  <div id="overlay" class="overlay hidden"></div>
+  <div id="modal" class="modal hidden">
+    <div class="modal-stars">✨ ⭐ 💫 🌟 ✨</div>
+    <div class="modal-word">NOSTALGI</div>
+    <div class="modal-sub">30 år på den här planeten.<br>Nu firar vi varenda dag av dem.</div>
+    <div class="modal-list">
+      <div>🍼 Uppvuxna i Sverige</div>
+      <div>🏫 Skolgårdar, lov & somrar</div>
+      <div>💿 Låtar vi kan utantill</div>
+      <div>🌍 Resor, äventyr, kärlek</div>
+      <div>🎂 30 år — och vi har precis börjat</div>
+    </div>
+    <button class="modal-btn" onclick="closeModal()">STÄNG ✕</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
